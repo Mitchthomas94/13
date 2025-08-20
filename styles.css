@@ -1,0 +1,48 @@
+:root{
+  --bg:#ffffff;
+  --fg:#0b1220;
+  --muted:#667085;
+  --border:#e5e7eb;
+  --primary:#0ea5e9;
+  --ring: rgba(14,165,233,.18);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif; color:var(--fg); background:var(--bg)}
+.container{max-width:1120px; margin:0 auto; padding:0 16px}
+a{color:var(--primary)}
+/* Header */
+header{position:sticky; top:0; z-index:10; background:#fff; border-bottom:1px solid var(--border)}
+.header-bar{display:flex; align-items:center; justify-content:space-between; padding:12px 0; gap:16px}
+.brand{display:flex; align-items:center; gap:10px; text-decoration:none; color:inherit; font-weight:800}
+.brand img{height:36px; width:auto; display:block}
+nav.nav{display:flex; gap:20px; font-size:14px; align-items:center; flex-wrap:wrap}
+nav.nav a{text-decoration:none; color:#0b1220}
+.btn{display:inline-block; padding:10px 16px; border-radius:10px; font-weight:600; text-decoration:none}
+.btn-primary{background:var(--primary); color:#fff; box-shadow:0 8px 22px var(--ring)}
+.btn-outline{border:1px solid var(--border); color:inherit; background:#fff}
+.badge{display:inline-flex; align-items:center; gap:8px; font-weight:600; padding:6px 10px; border-radius:999px; font-size:12px; background:#f0f9ff; color:#0369a1; border:1px solid #e0f2fe}
+/* Layout */
+.section{padding:64px 0}
+.card{border:1px solid var(--border); border-radius:18px; padding:24px; background:#fff; box-shadow:0 1px 2px rgba(0,0,0,0.04)}
+.grid{display:grid; gap:24px}
+.grid-2{grid-template-columns:1fr}
+.grid-3{grid-template-columns:1fr}
+.grid-4{grid-template-columns:1fr}
+@media(min-width:900px){
+  .grid-2{grid-template-columns:1fr 1fr}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-4{grid-template-columns:repeat(4,1fr)}
+}
+h1{font-size:40px; line-height:1.1; margin:0}
+h2{font-size:28px; margin:0}
+p{color:var(--muted)}
+ul{padding-left:18px}
+/* Footer */
+footer{border-top:1px solid var(--border); margin-top:64px; background:#fff}
+.footer-wrap{display:flex; flex-direction:column; gap:16px; padding:24px 0}
+.footer-grid{display:flex; flex-wrap:wrap; gap:24px; align-items:flex-start}
+footer a{text-decoration:none}
+.muted{color:var(--muted); font-size:12px}
+/* Page wrapper */
+.main{min-height:60vh}
